@@ -1,0 +1,20 @@
+# Cookie di sessione di Advent of Code: dà accesso all'account, mai versionarlo.
+.aoc_session
+
+# Input e testi dei puzzle sono personali: Advent of Code chiede di non ridistribuirli.
+*/input/
+*/puzzles/
+
+# Registro locale degli invii e lock.
+answers.json
+.submit.lock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
