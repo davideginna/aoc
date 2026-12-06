@@ -5,6 +5,18 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-06
+
+### Aggiunto
+- **2022**, **2021**, **2020**, **2019**: tutti i giorni completi (50/50 ⭐ ciascuno).
+- **2019**: modulo condiviso `intcode.py` per il computer Intcode.
+- **2026**: giorni 1-6 (struttura a cartelle con `unittest`).
+- README per ogni anno con tabella dei giorni e tecniche usate.
+
+### Modificato
+- `aoc.py`: anno sempre esplicito, una cartella per anno, invii serializzati
+  con un lock su file.
+
 ## [1.0.0] - 2026-12-06
 
 ### Aggiunto

@@ -19,7 +19,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Dipendenze](https://img.shields.io/badge/dipendenze-zero-success)
-![Stelle](https://img.shields.io/badge/stelle-124%20⭐-gold)
+![Stelle](https://img.shields.io/badge/stelle-336%20⭐-gold)
 ![Licenza](https://img.shields.io/badge/licenza-MIT-blue)
 
 </div>
@@ -30,9 +30,14 @@
 
 | Anno | Stelle | Progresso | |
 |:---:|:---:|---|---|
+| [**2026**](2026/) | 12 ⭐ | `★★★★★★★★★★★★` | in corso |
 | [**2025**](2025/) | 24/24 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★` | 12 giorni, nuovo formato |
 | [**2024**](2024/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | alla ricerca dello Storico Capo |
 | [**2023**](2023/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | produzione globale di neve |
+| [**2022**](2022/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | spedizione nella giungla |
+| [**2021**](2021/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | le chiavi della slitta in fondo al mare |
+| [**2020**](2020/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | vacanza tropicale |
+| [**2019**](2019/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | Intcode e il Sistema Solare |
 
 Ogni cartella d'anno ha il suo README con la tabella dei giorni e la tecnica usata.
 
@@ -41,7 +46,7 @@ Ogni cartella d'anno ha il suo README con la tabella dei giorni e la tecnica usa
 Requisiti: Python 3.10 o superiore, nessuna dipendenza esterna.
 
 ```bash
-# dalla radice del repository
+# dalla radice del repository (2019-2025)
 python3 -m 2024.day01
 # part1: ...
 # part2: ...
@@ -76,8 +81,10 @@ python3 aoc.py submit 2024 5 1 1234   # invia una risposta (anno, giorno, parte,
 │   ├── ...
 │   ├── input/        # (non versionato) input personali
 │   └── puzzles/      # (non versionato) testi scaricati
-├── 2024/
-└── 2025/
+├── 2019/            # include intcode.py, il computer condiviso dai giorni Intcode
+├── ...
+├── 2025/
+└── 2026/            # struttura diversa: una cartella per giorno (vedi 2026/README.md)
 ```
 
 Ogni `dayDD.py` segue lo stesso schema:
