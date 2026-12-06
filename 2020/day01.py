@@ -19,7 +19,10 @@ def part1(entries):
 
 
 def part2(entries):
-    """Fissata la prima voce, cerca la coppia restante con un insieme: O(n^2)."""
+    """Fissata la prima voce, cerca la coppia restante con un insieme: O(n^2).
+
+    Le tre voci devono essere in posizioni diverse; il controllo sui valori
+    è equivalente perché le voci dell'input sono tutte distinte."""
     values = set(entries)
     for i, first in enumerate(entries):
         for second in entries[i + 1:]:
