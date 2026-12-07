@@ -26,6 +26,10 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 USER_AGENT = "aoc-local-solver (personal use)"
 ANSWERS_FILE = ROOT / "answers.json"
+# Intervallo minimo tra due richieste al sito, valido per tutti i processi.
+# Troppe richieste ravvicinate fanno bannare l'IP (HTTP 403) per ore.
+MIN_SECONDS_BETWEEN_REQUESTS = 5
+REQUEST_LOCK_FILE = ROOT / ".request.lock"
 
 
 def year_dir(year: int) -> Path:
@@ -38,7 +42,30 @@ def read_input(day: int, year: int) -> str:
     return (year_dir(year) / "input" / f"day{day:02d}.txt").read_text()
 
 
+def _wait_for_request_slot(lock) -> None:
+    """Con il lock già acquisito, attende finché dall'ultima richiesta (di
+    qualunque processo) non sono passati MIN_SECONDS_BETWEEN_REQUESTS secondi.
+    L'ora dell'ultima richiesta è salvata nel file di lock stesso."""
+    lock.seek(0)
+    content = lock.read().strip()
+    last_request = float(content) if content else 0.0
+    delay = last_request + MIN_SECONDS_BETWEEN_REQUESTS - time.time()
+    if delay > 0:
+        time.sleep(delay)
+    lock.seek(0)
+    lock.truncate()
+    lock.write(str(time.time()))
+    lock.flush()
+
+
 def _request(url: str, data: bytes | None = None) -> str:
+    with open(REQUEST_LOCK_FILE, "a+") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        _wait_for_request_slot(lock)
+    return _send_request(url, data)
+
+
+def _send_request(url: str, data: bytes | None = None) -> str:
     cookie = (ROOT / ".aoc_session").read_text().strip()
     req = urllib.request.Request(
         url, data=data, headers={"Cookie": f"session={cookie}", "User-Agent": USER_AGENT}
@@ -69,7 +96,6 @@ def download_year(year: int, days: int = 25) -> None:
         text = _request(f"https://adventofcode.com/{year}/day/{day}/input")
         (folder / f"day{day:02d}.txt").write_text(text)
         fetch_puzzle(day, year)
-        time.sleep(1)
 
 
 def _load_answers() -> list[dict]:

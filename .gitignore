@@ -21,3 +21,4 @@ __pycache__/
 
 # 2026 usa una cartella per giorno con input.txt accanto alla soluzione.
 */day*/input.txt
+.request.lock
