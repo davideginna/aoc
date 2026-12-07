@@ -5,6 +5,16 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-07
+
+### Aggiunto
+- **2018**, **2017**, **2016**, **2015**: tutti i giorni completi (50/50 ⭐ ciascuno).
+- Moduli condivisi `2016/assembunny.py` e `2018/elfcode.py`.
+
+### Modificato
+- `aoc.py`: intervallo minimo di 5 s tra le richieste, valido tra processi
+  (troppe richieste ravvicinate fanno bannare l'IP).
+
 ## [1.1.0] - 2026-12-06
 
 ### Aggiunto

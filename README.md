@@ -19,7 +19,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Dipendenze](https://img.shields.io/badge/dipendenze-zero-success)
-![Stelle](https://img.shields.io/badge/stelle-336%20⭐-gold)
+![Stelle](https://img.shields.io/badge/stelle-536%20⭐-gold)
 ![Licenza](https://img.shields.io/badge/licenza-MIT-blue)
 
 </div>
@@ -38,6 +38,10 @@
 | [**2021**](2021/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | le chiavi della slitta in fondo al mare |
 | [**2020**](2020/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | vacanza tropicale |
 | [**2019**](2019/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | Intcode e il Sistema Solare |
+| [**2018**](2018/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | viaggi nel tempo |
+| [**2017**](2017/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | dentro il computer di Babbo Natale |
+| [**2016**](2016/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | contro Easter Bunny |
+| [**2015**](2015/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | dove tutto è cominciato |
 
 Ogni cartella d'anno ha il suo README con la tabella dei giorni e la tecnica usata.
 
@@ -46,7 +50,7 @@ Ogni cartella d'anno ha il suo README con la tabella dei giorni e la tecnica usa
 Requisiti: Python 3.10 o superiore, nessuna dipendenza esterna.
 
 ```bash
-# dalla radice del repository (2019-2025)
+# dalla radice del repository (2015-2025)
 python3 -m 2024.day01
 # part1: ...
 # part2: ...
@@ -81,6 +85,10 @@ python3 aoc.py submit 2024 5 1 1234   # invia una risposta (anno, giorno, parte,
 │   ├── ...
 │   ├── input/        # (non versionato) input personali
 │   └── puzzles/      # (non versionato) testi scaricati
+├── 2015/
+├── 2016/            # include assembunny.py (interprete condiviso)
+├── ...
+├── 2018/            # include elfcode.py (istruzioni condivise)
 ├── 2019/            # include intcode.py, il computer condiviso dai giorni Intcode
 ├── ...
 ├── 2025/
