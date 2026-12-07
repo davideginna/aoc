@@ -1,14 +1,10 @@
-"""Advent of Code 2026 - Day 3: Foggy Forest.
+"""2026 Day 3: Foggy Forest
 
 Part 1: count the grid-aligned squares whose four corners are all trees (#).
 Part 2: same, but squares may be rotated at any angle.
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
 
-import sys
-from pathlib import Path
-
+from aoc import read_input
 
 def parse_trees(text: str) -> set[tuple[int, int]]:
     """Return the (row, col) positions of every tree (#); blank lines are ignored."""
@@ -63,13 +59,152 @@ def part2(trees: set[tuple[int, int]]) -> int:
     return squares
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    trees = parse_trees(input_path.read_text())
-    print("Part 1:", part1(trees))
-    print("Part 2:", part2(trees))
+# The puzzle's small example maps, each with its expected number of squares.
+ONE_SQUARE_EXAMPLES = [
+    """\
+#...#
+.....
+.....
+.....
+#...#
+""",
+    """\
+.#..#
+.....
+.....
+.#..#
+""",
+    """\
+.....
+.##..
+.##..
+.....
+""",
+    """\
+#.###
+.##.#
+##.##
+.#.#.
+.##.#
+""",
+]
+
+TWO_SQUARE_EXAMPLES = [
+    """\
+#..#
+.##.
+.##.
+#..#
+""",
+    """\
+#...#
+.....
+..#.#
+.....
+#.#.#
+""",
+    """\
+#...#..
+.......
+..#...#
+.......
+#...#..
+.......
+..#...#
+""",
+    """\
+.##..
+.##.#
+.....
+#.##.
+..##.
+""",
+]
+
+FIVE_SQUARE_EXAMPLE = """\
+#.#.#
+.....
+#.#.#
+.....
+#.#.#
+"""
+
+# The main example: answer 30.
+EXAMPLE = """\
+#####
+#####
+#####
+#####
+#####
+"""
+
+# Part 2 examples (rotated squares allowed).
+PART2_ONE_SQUARE_EXAMPLES = [
+    ONE_SQUARE_EXAMPLES[0],
+    """\
+.#...
+....#
+.....
+#....
+...#.
+""",
+    """\
+..#..
+.....
+#...#
+.....
+..#..
+""",
+    """\
+....#..
+.......
+#......
+.......
+......#
+.......
+..#....
+""",
+]
+
+PART2_SIX_SQUARE_EXAMPLES = [
+    """\
+#..#..#
+.......
+.......
+#..#..#
+.......
+.......
+#..#..#
+""",
+    """\
+..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..
+""",
+]
+
+# The main Part 2 example: answer 196.
+PART2_EXAMPLE = "#######\n" * 7
 
 
 if __name__ == "__main__":
-    main()
+    for expected, maps in ((1, ONE_SQUARE_EXAMPLES), (2, TWO_SQUARE_EXAMPLES)):
+        for text in maps:
+            assert part1(parse_trees(text)) == expected
+    assert part1(parse_trees(FIVE_SQUARE_EXAMPLE)) == 5
+    assert part1(parse_trees(EXAMPLE)) == 30
+    for expected, maps in (
+        (1, PART2_ONE_SQUARE_EXAMPLES),
+        (6, PART2_SIX_SQUARE_EXAMPLES),
+        (5, [ONE_SQUARE_EXAMPLES[3]]),
+    ):
+        for text in maps:
+            assert part2(parse_trees(text)) == expected
+    assert part2(parse_trees(PART2_EXAMPLE)) == 196
+    data = parse_trees(read_input(3, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))

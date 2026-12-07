@@ -1,15 +1,12 @@
-"""Advent of Code 2026 - Day 1: Dusty Shed.
+"""2026 Day 1: Dusty Shed
 
 Part 1: multiply together the three IDs that appear most often in the input.
 Part 2: multiply together the three IDs that appear least often in the input.
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
-
-import sys
 from collections import Counter
 from math import prod
-from pathlib import Path
+
+from aoc import read_input
 
 
 def parse_ids(text: str) -> list[int]:
@@ -31,13 +28,34 @@ def part2(ids: list[int]) -> int:
     return prod(bottom_three)
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    ids = parse_ids(input_path.read_text())
-    print("Part 1:", part1(ids))
-    print("Part 2:", part2(ids))
+EXAMPLE = """\
+57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76
+"""
 
 
 if __name__ == "__main__":
-    main()
+    assert part1(parse_ids(EXAMPLE)) == 186276
+    assert part2(parse_ids(EXAMPLE)) == 193050
+    data = parse_ids(read_input(1, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))

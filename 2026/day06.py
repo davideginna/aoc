@@ -1,4 +1,4 @@
-"""Advent of Code 2026 - Day 6: Obscured Airfield.
+"""2026 Day 6: Obscured Airfield
 
 The input describes the wires of a square grid of lights as an undirected
 adjacency list ("7-8,6" = light 7 is wired to lights 8 and 6).
@@ -7,14 +7,11 @@ Part 1: find the ID of the light exactly in the middle of the grid.
 Part 2: lay the grid out on the plane so that lights 1, 2 and 3 land on given
 coordinates (the grid may be rotated, flipped and scaled), then report where
 light 2026 ends up.
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
-
-import sys
 from collections import defaultdict
 from fractions import Fraction
-from pathlib import Path
+
+from aoc import read_input
 
 
 def parse_wires(text: str) -> dict[int, set[int]]:
@@ -143,13 +140,21 @@ def part2(
     return f"{x},{y}"
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    neighbours = parse_wires(input_path.read_text())
-    print("Part 1:", part1(neighbours))
-    print("Part 2:", part2(neighbours))
+EXAMPLE = """\
+7-8
+6-9,8
+1-4,6
+5-7,6,2
+9-2,4
+3-1
+8-3
+"""
 
 
 if __name__ == "__main__":
-    main()
+    assert part1(parse_wires(EXAMPLE)) == 6
+    anchors = {1: (11, 20), 2: (10, 22), 3: (12, 20)}
+    assert part2(parse_wires(EXAMPLE), anchors, target=7) == "12,22"
+    data = parse_wires(read_input(6, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))

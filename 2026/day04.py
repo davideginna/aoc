@@ -1,16 +1,13 @@
-"""Advent of Code 2026 - Day 4: Perilous Pier.
+"""2026 Day 4: Perilous Pier
 
 Part 1: for each barcode (colors r/o/y/g/b/v, '?' = unreadable), find the
 shortest instruction list that, repeated cyclically, reproduces every known
 color; sum those lengths.
 Part 2: the lines are one barcode split by stray newlines; join them and find
 the shortest instruction list for that single long barcode.
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
 
-import sys
-from pathlib import Path
+from aoc import read_input
 
 UNKNOWN = "?"
 
@@ -57,13 +54,44 @@ def part2(barcodes: list[str]) -> int:
     return min_instructions("".join(barcodes))
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    barcodes = parse_barcodes(input_path.read_text())
-    print("Part 1:", part1(barcodes))
-    print("Part 2:", part2(barcodes))
+EXAMPLE = """\
+rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???
+"""
+
+EXAMPLE_PART2 = """\
+rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+"""
 
 
 if __name__ == "__main__":
-    main()
+    expected = [3, 2, 5, 4, 1, 1]
+    assert [min_instructions(b) for b in parse_barcodes(EXAMPLE)] == expected
+    assert part1(parse_barcodes(EXAMPLE)) == 16
+    assert part2(parse_barcodes(EXAMPLE_PART2)) == 16
+    # rrovbrgogryybvro is the 16-instruction answer given in the puzzle text.
+    barcode = "".join(parse_barcodes(EXAMPLE_PART2))
+    instructions = "rrovbrgogryybvro"
+    for i, color in enumerate(barcode):
+        if color != "?":
+            assert instructions[i % len(instructions)] == color
+    data = parse_barcodes(read_input(4, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))

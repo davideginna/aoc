@@ -5,6 +5,10 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+### Modificato
+- **2026**: stessa struttura degli altri anni (`2026/dayDD.py` con gli esempi
+  come `assert`, input in `2026/input/`); niente più cartelle per giorno.
+
 ## [1.2.0] - 2026-12-07
 
 ### Aggiunto

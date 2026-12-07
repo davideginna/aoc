@@ -50,7 +50,7 @@ Ogni cartella d'anno ha il suo README con la tabella dei giorni e la tecnica usa
 Requisiti: Python 3.10 o superiore, nessuna dipendenza esterna.
 
 ```bash
-# dalla radice del repository (2015-2025)
+# dalla radice del repository
 python3 -m 2024.day01
 # part1: ...
 # part2: ...
@@ -92,7 +92,7 @@ python3 aoc.py submit 2024 5 1 1234   # invia una risposta (anno, giorno, parte,
 ├── 2019/            # include intcode.py, il computer condiviso dai giorni Intcode
 ├── ...
 ├── 2025/
-└── 2026/            # struttura diversa: una cartella per giorno (vedi 2026/README.md)
+└── 2026/
 ```
 
 Ogni `dayDD.py` segue lo stesso schema:

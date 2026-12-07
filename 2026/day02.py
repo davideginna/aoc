@@ -1,4 +1,4 @@
-"""Advent of Code 2026 - Day 2: Fulminating Farmland.
+"""2026 Day 2: Fulminating Farmland
 
 Waypoints repeat in the color cycle r, o, y, g, b, v. The robot starts on a red
 waypoint and, for each instruction, moves forward to the next waypoint of the
@@ -7,13 +7,10 @@ given color (at least 1 step, at most 6).
 Part 1: total distance traveled by the program.
 Part 2: rearrange the program greedily so that every move is as long as
         possible, then report the total distance.
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
-
-import sys
 from collections import Counter
-from pathlib import Path
+
+from aoc import read_input
 
 COLOR_CYCLE = "roygbv"
 
@@ -64,13 +61,23 @@ def part2(program: str) -> int:
     return total
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    program = parse_program(input_path.read_text())
-    print("Part 1:", part1(program))
-    print("Part 2:", part2(program))
-
-
 if __name__ == "__main__":
-    main()
+    examples = {
+        "obbvb": 16,
+        "roygbv": 11,
+        "vbgyor": 30,
+        "vvvvvv": 35,
+    }
+    for program, expected in examples.items():
+        assert part1(parse_program(program)) == expected
+    examples = {
+        "rybryb": 32,
+        "vrvbvg": 33,
+        "groovyyoyo": 55,
+        "roygbvroygbvroygbv": 103,
+    }
+    for program, expected in examples.items():
+        assert part2(parse_program(program)) == expected
+    data = parse_program(read_input(2, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))

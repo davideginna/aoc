@@ -1,4 +1,4 @@
-"""Advent of Code 2026 - Day 5: Rhythmic Factory.
+"""2026 Day 5: Rhythmic Factory
 
 A fancy microwave starts at 0 and has unusual buttons: append [A], multiply
 [*A], floor-divide [/A], digit replace [A->B], [oct] (show the octal digits)
@@ -7,13 +7,11 @@ and [bksp] (drop the rightmost digit).
 Part 1: sum of every distinct number reachable with at most three presses.
 Part 2: sum of every distinct number reachable with any number of presses,
         on a four-digit screen (a press that would exceed 9999 does nothing).
-
-Usage: python3 solution.py [input_file]   (default: input.txt next to this file)
 """
 
 import re
-import sys
-from pathlib import Path
+
+from aoc import read_input
 
 # A button is the text between square brackets, e.g. "9", "*9", "1->9", "oct".
 BUTTON_PATTERN = re.compile(r"\[([^\]]+)\]")
@@ -82,13 +80,30 @@ def part2(buttons: list[str]) -> int:
     return sum(reachable_values_on_screen(buttons, max_value=9999))
 
 
-def main() -> None:
-    default_input = Path(__file__).with_name("input.txt")
-    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else default_input
-    buttons = parse_buttons(input_path.read_text())
-    print("Part 1:", part1(buttons))
-    print("Part 2:", part2(buttons))
+EXAMPLE = """\
+[9] [*9] [/2] [1->9] [oct] [bksp]
+"""
 
 
 if __name__ == "__main__":
-    main()
+    assert press(0, "3") == 3
+    assert press(3, "3") == 33
+    assert press(0, "*11") == 0
+    assert press(123, "*11") == 1353
+    assert press(118, "/7") == 16
+    assert press(16, "/7") == 2
+    assert press(101, "1->8") == 808
+    assert press(0, "0->8") == 8
+    assert press(123, "oct") == 173
+    assert press(173, "oct") == 255
+    assert press(26, "bksp") == 2
+    assert press(2, "bksp") == 0
+    assert press(0, "bksp") == 0
+    expected = {0, 1, 2, 4, 5, 8, 9, 11, 13, 36, 40, 49, 81, 89, 99,
+                119, 121, 143, 729, 819, 891, 999}
+    assert reachable_values(parse_buttons(EXAMPLE), 3) == expected
+    assert part1(parse_buttons(EXAMPLE)) == 4268
+    assert part2(parse_buttons(EXAMPLE)) == 35332647
+    data = parse_buttons(read_input(5, 2026))
+    print("part1:", part1(data))
+    print("part2:", part2(data))
