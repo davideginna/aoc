@@ -6,7 +6,7 @@
                /*~*\          ❄  Advent of Code 2026  ❄
               /~o~*~\
              /*~*~o~*\        In corso... 🎅
-            /~o~*~*~o~\       14 ★ finora
+            /~o~*~*~o~\       16 ★ finora
            /*~*~o~*~*~*\
           /~o~*~*~o~*~o~\
                 |||
@@ -28,7 +28,8 @@ python3 -m 2026.day01
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐⭐ | [day05.py](day05.py) | stati raggiungibili del microonde (BFS) |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ | [day06.py](day06.py) | griglia ricostruita dalle adiacenze + trasformazione nel piano |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [day08.py](day08.py) | stringa autoreferenziale: ogni lettera **risalita** fino al seed |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [day09.py](day09.py) | propagazione di vincoli sui collegamenti: grado 2 + **niente anelli prematuri** |
 
-**Totale: 14 ⭐** (anno in corso)
+**Totale: 16 ⭐** (anno in corso)
 
 > L'ultimo giorno ha una sola parte: la seconda stella si ottiene completando tutti gli altri.
