@@ -29,7 +29,9 @@ python3 -m 2026.day01
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ | [day06.py](day06.py) | griglia ricostruita dalle adiacenze + trasformazione nel piano |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [day08.py](day08.py) | stringa autoreferenziale: ogni lettera **risalita** fino al seed |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [day09.py](day09.py) | propagazione di vincoli sui collegamenti: grado 2 + **niente anelli prematuri** |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐⭐ | [day10.py](day10.py) | BFS per area + **A\*** con euristica sulle coppie di robot |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐ | [day11.py](day11.py) | programma eseguito su una **funzione di conteggio** costante a tratti |
 
-**Totale: 16 ⭐** (anno in corso)
+**Totale: 20 ⭐** (anno in corso)
 
 > L'ultimo giorno ha una sola parte: la seconda stella si ottiene completando tutti gli altri.
