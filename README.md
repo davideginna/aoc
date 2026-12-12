@@ -19,7 +19,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Dipendenze](https://img.shields.io/badge/dipendenze-zero-success)
-![Stelle](https://img.shields.io/badge/stelle-536%20⭐-gold)
+![Stelle](https://img.shields.io/badge/stelle-548%20⭐-gold)
 ![Licenza](https://img.shields.io/badge/licenza-MIT-blue)
 
 </div>
@@ -30,7 +30,7 @@
 
 | Anno | Stelle | Progresso | |
 |:---:|:---:|---|---|
-| [**2026**](2026/) | 12 ⭐ | `★★★★★★★★★★★★` | in corso |
+| [**2026**](2026/) | 24/24 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★` | 12 giorni, rifornimenti al laboratorio di Babbo Natale |
 | [**2025**](2025/) | 24/24 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★` | 12 giorni, nuovo formato |
 | [**2024**](2024/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | alla ricerca dello Storico Capo |
 | [**2023**](2023/) | 50/50 ⭐ | `★★★★★★★★★★★★★★★★★★★★★★★★★` ×2 | produzione globale di neve |

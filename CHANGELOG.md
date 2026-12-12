@@ -5,6 +5,9 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+### Aggiunto
+- **2026**: tutti i giorni completi (24/24 ⭐), giorni 7-12.
+
 ### Modificato
 - **2026**: stessa struttura degli altri anni (`2026/dayDD.py` con gli esempi
   come `assert`, input in `2026/input/`); niente più cartelle per giorno.
