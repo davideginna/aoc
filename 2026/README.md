@@ -31,7 +31,8 @@ python3 -m 2026.day01
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [day09.py](day09.py) | propagazione di vincoli sui collegamenti: grado 2 + **niente anelli prematuri** |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐⭐ | [day10.py](day10.py) | BFS per area + **A\*** con euristica sulle coppie di robot |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐ | [day11.py](day11.py) | programma eseguito su una **funzione di conteggio** costante a tratti |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐⭐ | [day12.py](day12.py) | mappa frattale riassunta per livello: **distanze tra le porte** dei blocchi (Dijkstra) |
 
-**Totale: 20 ⭐** (anno in corso)
+**Totale: 22 ⭐** (anno in corso)
 
 > L'ultimo giorno ha una sola parte: la seconda stella si ottiene completando tutti gli altri.
