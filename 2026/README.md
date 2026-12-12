@@ -27,6 +27,7 @@ python3 -m 2026.day01
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐⭐ | [day04.py](day04.py) | periodo minimo di un codice a barre con lacune |
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐⭐ | [day05.py](day05.py) | stati raggiungibili del microonde (BFS) |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐⭐ | [day06.py](day06.py) | griglia ricostruita dalle adiacenze + trasformazione nel piano |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐⭐ | [day07.py](day07.py) | istruzioni come **sistema lineare** risolto con Gauss-Jordan su frazioni |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐⭐ | [day08.py](day08.py) | stringa autoreferenziale: ogni lettera **risalita** fino al seed |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐⭐ | [day09.py](day09.py) | propagazione di vincoli sui collegamenti: grado 2 + **niente anelli prematuri** |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐⭐ | [day10.py](day10.py) | BFS per area + **A\*** con euristica sulle coppie di robot |
