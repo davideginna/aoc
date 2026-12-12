@@ -5,8 +5,8 @@
                 /o\
                /*~*\          ❄  Advent of Code 2026  ❄
               /~o~*~\
-             /*~*~o~*\        In corso... 🎅
-            /~o~*~*~o~\       16 ★ finora
+             /*~*~o~*\        Rifornimenti consegnati al laboratorio!
+            /~o~*~*~o~\       24/24 ★
            /*~*~o~*~*~*\
           /~o~*~*~o~*~o~\
                 |||
@@ -33,6 +33,6 @@ python3 -m 2026.day01
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐⭐ | [day11.py](day11.py) | programma eseguito su una **funzione di conteggio** costante a tratti |
 | 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐⭐ | [day12.py](day12.py) | mappa frattale riassunta per livello: **distanze tra le porte** dei blocchi (Dijkstra) |
 
-**Totale: 22 ⭐** (anno in corso)
+**Totale: 24/24 ⭐**
 
 > L'ultimo giorno ha una sola parte: la seconda stella si ottiene completando tutti gli altri.
