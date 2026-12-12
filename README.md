@@ -69,10 +69,15 @@ Per scaricare i tuoi:
 3. lancia:
 
 ```bash
+python3 aoc.py day 2024 5             # inizia un giorno: input, testo e 2024/day05.py
 python3 aoc.py download 2024          # input e testi di tutti i giorni
 python3 aoc.py text 2024 5            # testo di un giorno
 python3 aoc.py submit 2024 5 1 1234   # invia una risposta (anno, giorno, parte, risposta)
 ```
+
+`day` crea lo scheletro della soluzione solo se il file non esiste ancora.
+`day` e ogni risposta giusta inviata con `submit` avvisano se ci sono file
+`dayDD.py` non tracciati o non committati.
 
 ## 🎄 Struttura
 

@@ -5,6 +5,12 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+### Aggiunto
+- `aoc.py day YEAR DAY`: scarica input e testo del giorno e crea `dayDD.py`
+  da uno scheletro comune (senza sovrascrivere un file esistente).
+- `aoc.py`: avviso per le soluzioni `dayDD.py` non committate, mostrato da
+  `day` e dopo ogni risposta giusta inviata con `submit`.
+
 ## [1.3.0] - 2026-12-12
 
 ### Aggiunto
