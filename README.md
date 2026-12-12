@@ -1,5 +1,3 @@
-<div align="center">
-
 ```
                         ★
                        /o\
@@ -14,6 +12,8 @@
                        |||                 \___\___/\__,_\___|
                ~~~~~~~~~~~~~~~~~~~~~
 ```
+
+<div align="center">
 
 **Le mie soluzioni ad [Advent of Code](https://adventofcode.com), in Python 3 puro.**
 
