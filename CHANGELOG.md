@@ -5,6 +5,8 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/).
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-12
+
 ### Aggiunto
 - **2026**: tutti i giorni completi (24/24 ⭐), giorni 7-12.
 
