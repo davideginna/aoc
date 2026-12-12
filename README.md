@@ -15,7 +15,7 @@
 
 <div align="center">
 
-**Le mie soluzioni ad [Advent of Code](https://adventofcode.com), in Python 3 puro.**
+**Le sue soluzioni ad [Advent of Code](https://adventofcode.com), in Python 3 puro.**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Dipendenze](https://img.shields.io/badge/dipendenze-zero-success)
